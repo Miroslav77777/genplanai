@@ -1,0 +1,27 @@
+.root {
+  height: 100vh;
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  background: radial-gradient(circle at top, rgba(30, 41, 59, 0.6), transparent 55%),
+    linear-gradient(135deg, #0b1020 0%, #0f172a 50%, #111827 100%);
+  border-radius: 0;
+}
+
+.header {
+  padding: 16px 24px;
+  border-bottom: 1px solid rgba(148, 163, 184, 0.12);
+  background: rgba(15, 23, 42, 0.88);
+  backdrop-filter: blur(6px);
+}
+
+.body {
+  overflow: hidden;
+  padding: 16px 24px;
+}
+
+.footer {
+  padding: 16px 24px 24px;
+  border-top: 1px solid rgba(148, 163, 184, 0.12);
+  background: rgba(15, 23, 42, 0.92);
+  backdrop-filter: blur(6px);
+}

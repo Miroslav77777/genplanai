@@ -1,0 +1,14 @@
+.backdrop {
+  color: #e2e8f0;
+  background: rgba(11, 16, 32, 0.88);
+  z-index: 1300;
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  text-align: center;
+  padding: 24px;
+}

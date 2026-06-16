@@ -1,0 +1,9 @@
+._*
+.env
+.tmp
+.vs
+packages
+*.exe
+*.exe.config
+[Bb]in/
+[Oo]bj/
